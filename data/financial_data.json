@@ -4,7 +4,7 @@
     "corp_code": "00181712",
     "stock_code": "034730"
   },
-  "updated_at": "2026-11-01T07:04:36.373784+00:00",
+  "updated_at": "2026-12-01T16:56:56.215314+00:00",
   "source": "OpenDART",
   "currency_unit": "원",
   "statement_basis": "연결(CFS)",
@@ -767,6 +767,35 @@
         "receipt_date": "20260515",
         "report_name": "분기보고서 (2026.03)",
         "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260515001990"
+      },
+      {
+        "revenue": 41318607000000.0,
+        "operating_income": 5027845000000.0,
+        "net_income": 15297066000000.0,
+        "total_assets": 255650896000000.0,
+        "total_liabilities": 127606838000000.0,
+        "total_equity": 128044058000000.0,
+        "current_assets": 78837422000000.0,
+        "current_liabilities": 68188343000000.0,
+        "ratios": {
+          "debt_ratio_pct": 99.66,
+          "equity_ratio_pct": 50.09,
+          "current_ratio_pct": 115.62,
+          "operating_margin_pct": 12.17,
+          "net_margin_pct": 37.02,
+          "roa_pct": 6.11,
+          "roe_pct": 12.45,
+          "asset_turnover": 0.17,
+          "revenue_growth_pct": 33.11,
+          "operating_income_growth_pct": 507.67
+        },
+        "year": 2026,
+        "period": "3분기",
+        "report_code": "11014",
+        "receipt_no": "20261116001074",
+        "receipt_date": "20261116",
+        "report_name": "분기보고서 (2026.09)",
+        "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001074"
       }
     ]
   },
